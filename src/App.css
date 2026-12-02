@@ -1,0 +1,648 @@
+
+/* =========================================
+   1. GLOBAL STYLE
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f6f0;
+  color: #26372f;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+  overflow: hidden;
+}
+
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
+.navbar {
+  width: 100%;
+  min-height: 90px;
+  padding: 20px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f7f6f0;
+  position: relative;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #183d32;
+  line-height: 1.1;
+}
+
+.brand span {
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: 5px;
+  margin-top: 6px;
+  color: #a18458;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-links a {
+  font-size: 12px;
+  color: #58645b;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #a18458;
+}
+
+.nav-button {
+  display: inline-block;
+  padding: 17px 27px;
+  background: #183d32;
+  color: white;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.nav-button:hover {
+  background: #a18458;
+}
+
+
+/* =========================================
+   3. HERO SECTION
+   BACKGROUND: RINJANI-HERO.JPG
+========================================= */
+
+.hero-section {
+  width: 100%;
+  min-height: 680px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 90px 10%;
+  color: white;
+
+  background-image: url("/images/rinjani-hero.jpg");
+  background-size: cover;
+  background-position: center 55%;
+  background-repeat: no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(12, 30, 24, 0.78),
+    rgba(12, 30, 24, 0.35),
+    rgba(12, 30, 24, 0.15)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero-label {
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: #d6bd91;
+  margin-bottom: 28px;
+}
+
+.hero-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: normal;
+  line-height: 1.12;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+  color: #d6bd91;
+}
+
+.hero-description {
+  max-width: 510px;
+  color: #e5e9e3;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-block;
+  padding: 17px 26px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.primary-button {
+  background: #b99b6a;
+  color: white;
+}
+
+.primary-button:hover {
+  background: #183d32;
+}
+
+.secondary-button {
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  color: white;
+}
+
+.secondary-button:hover {
+  background: white;
+  color: #183d32;
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 30px;
+  left: 10%;
+  right: 10%;
+  display: flex;
+  justify-content: space-between;
+  z-index: 2;
+  color: #e5e9e3;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+
+/* =========================================
+   4. INTRODUCTION SECTION
+========================================= */
+
+.intro-section {
+  padding: 110px 10%;
+  background: #f7f6f0;
+  text-align: center;
+}
+
+.section-label {
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #a18458;
+  margin-bottom: 25px;
+}
+
+.intro-section h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 4vw, 50px);
+  font-weight: normal;
+  line-height: 1.25;
+  color: #183d32;
+  margin-bottom: 25px;
+}
+
+.intro-section > p:last-child {
+  max-width: 750px;
+  margin: auto;
+  font-size: 14px;
+  line-height: 2;
+  color: #788078;
+}
+
+
+/* =========================================
+   5. DESTINATION SECTION
+========================================= */
+
+.destination-section {
+  padding: 100px 8%;
+  background: #eeede5;
+}
+
+.destination-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.destination-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 4vw, 46px);
+  font-weight: normal;
+  color: #183d32;
+  margin-bottom: 18px;
+}
+
+.destination-heading > div > p:last-child {
+  font-size: 13px;
+  color: #788078;
+  line-height: 1.8;
+}
+
+.destination-count {
+  flex-shrink: 0;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #a18458;
+  border-bottom: 1px solid #a18458;
+  padding-bottom: 10px;
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.destination-card {
+  background: #f7f6f0;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(24, 61, 50, 0.12);
+}
+
+.destination-image {
+  width: 100%;
+  height: 245px;
+  position: relative;
+  overflow: hidden;
+  background: #b9c5b6;
+}
+
+.destination-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s;
+}
+
+.destination-card:hover .destination-image img {
+  transform: scale(1.06);
+}
+
+.featured-label {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 9px 12px;
+  background: #b99b6a;
+  color: white;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.destination-number {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  padding: 9px 12px;
+  background: rgba(24, 61, 50, 0.9);
+  color: white;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.destination-info {
+  padding: 25px;
+}
+
+.destination-location {
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #a18458;
+  margin-bottom: 12px;
+}
+
+.destination-info h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  color: #183d32;
+  margin-bottom: 15px;
+}
+
+.destination-meta {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.destination-meta span {
+  padding: 7px 12px;
+  background: #e8e7dd;
+  color: #667468;
+  font-size: 10px;
+}
+
+.trip-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  border-top: 1px solid #e2e0d5;
+  border-bottom: 1px solid #e2e0d5;
+  padding: 17px 0;
+}
+
+.trip-option {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.trip-label {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #a18458;
+}
+
+.trip-option strong {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  font-weight: normal;
+  color: #183d32;
+}
+
+.unavailable {
+  color: #a34d43 !important;
+}
+
+.destination-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #a18458;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.destination-link:hover {
+  color: #183d32;
+}
+
+
+/* =========================================
+   6. PRIVATE TRIP SECTION
+========================================= */
+
+.package-section {
+  padding: 110px 8%;
+  background: #f7f6f0;
+  text-align: center;
+}
+
+.package-section h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 4vw, 48px);
+  font-weight: normal;
+  color: #183d32;
+  margin-bottom: 20px;
+}
+
+.package-section > p:not(.section-label) {
+  max-width: 650px;
+  margin: auto;
+  font-size: 14px;
+  line-height: 1.9;
+  color: #788078;
+}
+
+.package-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 900px;
+  margin: 50px auto 40px;
+  text-align: left;
+}
+
+.package-option {
+  padding: 40px;
+  background: #eeede5;
+  border: 1px solid #e2e0d5;
+  transition: 0.3s;
+}
+
+.package-option:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(24, 61, 50, 0.08);
+}
+
+.package-icon {
+  font-family: Georgia, serif;
+  font-size: 35px;
+  color: #b99b6a;
+}
+
+.package-option h3 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: normal;
+  color: #183d32;
+  margin: 20px 0 15px;
+}
+
+.package-option p {
+  color: #727b73;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.package-duration {
+  display: block;
+  margin-top: 25px;
+  color: #a18458;
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+
+/* =========================================
+   7. FOOTER
+========================================= */
+
+.footer {
+  padding: 65px 8% 35px;
+  background: #183d32;
+  color: white;
+  text-align: center;
+}
+
+.footer h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  font-size: 12px;
+  line-height: 2;
+  color: #c2cec4;
+}
+
+.footer p:last-child {
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+
+/* =========================================
+   8. RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .navbar {
+    padding: 20px 5%;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .destination-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-section {
+    min-height: 600px;
+  }
+}
+
+
+/* =========================================
+   9. RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px 5%;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 10px;
+  }
+
+  .nav-button {
+    padding: 13px 22px;
+  }
+
+  .hero-section {
+    min-height: 620px;
+    padding: 70px 7%;
+    background-position: center;
+  }
+
+  .hero-content h1 {
+    font-size: 45px;
+  }
+
+  .hero-label {
+    letter-spacing: 3px;
+    font-size: 9px;
+  }
+
+  .hero-buttons {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero-bottom {
+    left: 7%;
+    right: 7%;
+    gap: 15px;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .intro-section,
+  .destination-section,
+  .package-section {
+    padding: 75px 7%;
+  }
+
+  .destination-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .destination-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-image {
+    height: 250px;
+  }
+
+  .package-options {
+    grid-template-columns: 1fr;
+  }
+
+  .package-option {
+    padding: 30px;
+  }
+
+  .footer {
+    padding: 55px 7% 30px;
+  }
+}
